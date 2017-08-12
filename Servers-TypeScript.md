@@ -1,5 +1,3 @@
-# TypeScript
-
 ## [typescript-language-server](https://github.com/prabirshrestha/typescript-language-server)
 
 ### Installing server
