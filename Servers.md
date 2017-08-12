@@ -1,3 +1,3 @@
 # Server Registration Links
 
-* [python](https://github.com/prabirshrestha/vim-lsp/wiki/Sources---Python)
+* [python](https://github.com/prabirshrestha/vim-lsp/wiki/Servers-Python)
