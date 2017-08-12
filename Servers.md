@@ -1,3 +1,1 @@
-_sorted alphabetically_
-
-**Refer to the sidebar**
+**Refer to the sidebar.** _sorted alphabetically_
