@@ -1,5 +1,3 @@
-# Python
-
 ## [python-language-server](https://github.com/palantir/python-language-server)
 
 A Python 2.7 and 3.4+ implementation of the Language Server Protocol.
