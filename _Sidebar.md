@@ -1,3 +1,3 @@
-## Home
+* [[Home]]
 * [[Servers]]
     - [Python](Servers-Python)
