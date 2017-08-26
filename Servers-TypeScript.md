@@ -5,7 +5,7 @@
 ```sh
 npm install -g typescript typescript-language-server
 ```
-**Note: `tsserver` is required to be in path.**
+**Note: `tsserver` is required to be in path. If you would like to point to a custom version of tsserver use `--tsserver-path <path>` where `<path>` is the absolute path of tsserver.**
 
 ### Registering in .vimrc
 
