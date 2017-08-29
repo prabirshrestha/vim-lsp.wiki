@@ -1,4 +1,6 @@
-## [Rust Language Server (aka RLS)](https://github.com/sourcegraph/go-langserver)
+## [Rust Language Server (aka RLS)](https://github.com/rust-lang-nursery/rls)
+
+**RLS is in the alpha stage of development.** It may not work as expected in some cases.
 
 ### Installing server
 
