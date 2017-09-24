@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Servers]]
+    - [Clangd](Servers-Clangd)
     - [Docker](Servers-Docker)
     - [Flow](Servers-Flow)
     - [Go](Servers-Go)
