@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Servers]]
     - [Clangd](Servers-Clangd)
+    - [cquery](Servers-cquery)
     - [Docker](Servers-Docker)
     - [Flow](Servers-Flow)
     - [Go](Servers-Go)
