@@ -1,6 +1,6 @@
 ## [go-langserver](https://github.com/sourcegraph/go-langserver)
 
-NOTE: As of Dec 10 2017, the go-langserver does NOT support autocompletion.
+*NOTE:* As of Dec 10 2017, the go-langserver does NOT support autocompletion.
 
 ### Installing server
 
