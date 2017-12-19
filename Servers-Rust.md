@@ -8,6 +8,8 @@ Follow instructions at https://github.com/rust-lang-nursery/rls#setup in order t
 
 ### Registering in .vimrc
 
+This code requires neovim v0.2.0+; in earlier versions, *it will cause a syntax error*.
+
 ```vim
 if executable('rls')
     au User lsp_setup call lsp#register_server({
