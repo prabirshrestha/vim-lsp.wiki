@@ -57,6 +57,8 @@ rm -r llvm llvm-build
 
 ### Registering in .vimrc
 
+This code requires neovim v0.2.0+; in earlier versions, *it will cause a syntax error*.
+
 ```vim
 if executable('clangd')
     au User lsp_setup call lsp#register_server({
