@@ -1,8 +1,8 @@
 * [[Home]]
 * [[Servers]]
-    - [Clangd](Servers-Clangd)
+    - [Clangd - C/C++](Servers-Clangd)
     - [Css/Less/Sass](Servers-Css)
-    - [cquery](Servers-cquery)
+    - [cquery - C/C++](Servers-cquery)
     - [Docker](Servers-Docker)
     - [Flow](Servers-Flow)
     - [Go](Servers-Go)
