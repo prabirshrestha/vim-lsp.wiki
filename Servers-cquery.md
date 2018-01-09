@@ -2,7 +2,7 @@
 
 ### Installing server
 
-Refer https://github.com/jacobdufault/cquery for installing cquery.
+Refer https://github.com/jacobdufault/cquery/wiki for installing cquery.
 
 ### Registering in .vimrc
 
