@@ -7,7 +7,7 @@ Refer https://github.com/jacobdufault/cquery/wiki for installing cquery.
 ### Registering in .vimrc
 
 ```vim
-if executable('app')
+if executable('cquery')
    au User lsp_setup call lsp#register_server({
       \ 'name': 'cquery',
       \ 'cmd': {server_info->['app']},
