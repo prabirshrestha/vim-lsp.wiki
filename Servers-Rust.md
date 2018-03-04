@@ -4,6 +4,11 @@
 
 ### Installing server
 
+```
+rustup update
+rustup component add rls-preview rust-analysis rust-src
+```
+
 Follow instructions at https://github.com/rust-lang-nursery/rls#setup in order to install and setup rust language server.
 
 ### Registering in .vimrc
