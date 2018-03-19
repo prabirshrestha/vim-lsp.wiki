@@ -17,3 +17,11 @@ if executable('cquery')
       \ })
 endif
 ```
+
+### Additional cquery features
+
+If you want to use cquery features that use extensions to language server protocol, [vim-lsp-cquery plugin](https://github.com/pdavydov108/vim-lsp-cquery) may help you. It adds commands to get all functions that override this one, or get a list of all variables that are objects of some user-defined class.
+
+### Project configuration
+
+Note, that as many clang/llvm based tools do, cquery, in order to work properly, requires a file `compile_commands.json`, that store a description of how compiler is invoked, what macro definitions are passed to it, etc. Use your build system of choice to generate it. See [llvm page about compilation database](https://clang.llvm.org/docs/JSONCompilationDatabase.html).
