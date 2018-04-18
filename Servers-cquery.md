@@ -13,10 +13,11 @@ if executable('cquery')
       \ 'cmd': {server_info->['cquery']},
       \ 'root_uri': {server_info->lsp#utils#path_to_uri(lsp#utils#find_nearest_parent_file_directory(lsp#utils#get_buffer_path(), 'compile_commands.json'))},
       \ 'initialization_options': { 'cacheDirectory': '/path/to/cquery/cache' },
-      \ 'whitelist': ['c', 'cpp', 'objc', 'objcpp'],
+      \ 'whitelist': ['c', 'cpp', 'objc', 'objcpp', 'cc'],
       \ })
 endif
 ```
+where `/path/to/cquery/cache` can be e.g. `/tmp/cquery/cache`.
 
 ### Additional cquery features
 
