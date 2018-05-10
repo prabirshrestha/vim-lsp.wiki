@@ -8,9 +8,19 @@
 npm install -g typescript typescript-language-server
 ```
 
-### Using [vim-lsp-typescript](https://github.com/ryanolsonx/vim-lsp-typescript) plugin
+Once the `typescript-language-server` is installed, you can either:
+1. Install [vim-lsp-typescript](https://github.com/ryanolsonx/vim-lsp-typescript)
+OR
+2. Register the `typescript-language-server` yourself in your .vimrc
 
-You can either register the `typescript-language-server` in your .vimrc yourself (as described below) or you can simply install the `vim-lsp-typescript` plugin, which will handle all of that for you.
+### Installing [vim-lsp-typescript](https://github.com/ryanolsonx/vim-lsp-typescript)
+
+If you'd like the `vim-lsp-typescript` plugin to register the `typescript-language-server` for you, install the `vim-lsp-typescript` plugin:
+
+```vim
+" After vim-lsp, etc
+Plug 'ryanolsonx/vim-lsp-typescript'
+```
 
 ### Registering in .vimrc
 
