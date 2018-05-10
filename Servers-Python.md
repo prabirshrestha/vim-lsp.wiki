@@ -15,7 +15,7 @@ OR
 
 ### Installing [vim-lsp-python](https://github.com/ryanolsonx/vim-lsp-python)
 
-If you'd like the `vim-lsp-python` plugin to manage registering the `python-language-server`, you can install the plugin using `vim-plug`:
+If you'd like the `vim-lsp-python` plugin to register the `python-language-server` for you, install the `vim-lsp-python` plugin:
 
 ```vim
 " After vim-lsp, etc
