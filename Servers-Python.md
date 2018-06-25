@@ -33,3 +33,18 @@ if executable('pyls')
         \ })
 endif
 ```
+
+### Workspace Configuration
+`python-language-server` has several settings that can be tweaked through the workspace configuration. For example, enabling `pydocstyle` (which is disabled by default):
+```vim
+if executable('pyls')
+    au User lsp_setup call lsp#register_server({
+        \ 'name': 'pyls',
+        \ 'cmd': {server_info->['pyls']},
+        \ 'whitelist': ['python'],
+        \ 'workspace_config': {'pyls': {'plugins': {'pydocstyle': {'enabled': v:true}}}}
+        \ })
+endif
+```
+
+The full set of options that can be manipulated can be found in [package.json](https://github.com/palantir/python-language-server/blob/develop/vscode-client/package.json).
