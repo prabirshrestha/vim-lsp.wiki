@@ -8,6 +8,7 @@
     - [Go](Servers-Go)
     - [PHP](Servers-PHP)
     - [Python](Servers-Python)
+    - [Ruby](Servers-Ruby)
     - [Rust](Servers-Rust)
     - [TypeScript](Servers-TypeScript)
     - [OCaml+Reason](Servers-OCaml---Reason)
