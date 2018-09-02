@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Servers]]
+    - [ccls - C/C++](Servers-ccls)
     - [Clangd - C/C++](Servers-Clangd)
     - [Css/Less/Sass](Servers-Css)
     - [cquery - C/C++](Servers-cquery)
