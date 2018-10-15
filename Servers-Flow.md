@@ -2,7 +2,7 @@
 
 There are two support language server for Flow. Use any one of them.
 
-## [Office Flow LSP](https://flow.org/)
+## [Offical Flow LSP](https://flow.org/)
 
 ### Installing server
 
