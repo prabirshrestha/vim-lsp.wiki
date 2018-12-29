@@ -20,6 +20,14 @@ sudo pacman -S clang-tools-extra
 brew install llvm
 ```
 
+#### Windows (scoop)
+
+```sh
+scoop install llvm
+```
+
+`clangd` is included as part of `scoop install llvm`
+
 #### Building from source
 
 ##### Requirements
