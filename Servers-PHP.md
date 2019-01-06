@@ -21,3 +21,20 @@ au User lsp_setup call lsp#register_server({
      \ 'whitelist': ['php'],                                                     
      \ })
 ```
+
+## [intelephense-server](https://www.npmjs.com/package/intelephense-server)
+
+A node implementation.
+
+`npm -g install intelephense-server`
+
+### Registering in .vimrc
+```vim
+au User lsp_setup call lsp#register_server({
+     \ 'name': 'intelephense',
+     \ 'cmd': {server_info->['node', expand('~/.npm-global/lib/node_modules/intelephense-server/lib/server.js'), '--stdio']},
+     \ 'whitelist': ['php'],
+     \ })
+```
+
+If you don't have a `~/.npm-global` folder, then probably `/usr/lib/node_modules/`.
