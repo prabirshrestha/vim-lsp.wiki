@@ -11,5 +11,5 @@
     - [Python](Servers-Python)
     - [Ruby](Servers-Ruby)
     - [Rust](Servers-Rust)
-    - [TypeScript](Servers-TypeScript)
+    - [TypeScript (or JavaScript)](Servers-TypeScript)
     - [OCaml+Reason](Servers-OCaml---Reason)
