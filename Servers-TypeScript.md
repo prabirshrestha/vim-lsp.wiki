@@ -26,6 +26,8 @@ If you'd like the `vim-lsp-typescript` plugin to register the `typescript-langua
 Plug 'ryanolsonx/vim-lsp-typescript'
 ```
 
+For more information, check out [ryanolsonx/vim-lsp-typescript](https://github.com/ryanolsonx/vim-lsp-typescript).
+
 ### Registering in .vimrc
 
 Here's an example that shows how to manually setup a language server for TypeScript.
