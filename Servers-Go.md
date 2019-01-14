@@ -7,7 +7,6 @@ Pick any one of the following servers.
 ```sh
 go get -u golang.org/x/tools/cmd/golsp
 go get -u github.com/sourcegraph/go-langserver
-go get -u github.com/saibing/bingo
 ```
 
 ### Registering in .vimrc
