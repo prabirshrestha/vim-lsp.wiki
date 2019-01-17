@@ -5,17 +5,17 @@
 Pick any one of the following servers.
 
 ```sh
-go get -u golang.org/x/tools/cmd/golsp
+go get -u golang.org/x/tools/cmd/gopls
 go get -u github.com/sourcegraph/go-langserver
 ```
 
 ### Registering in .vimrc
 
 ```vim
-if executable('golsp')
+if executable('gopls')
     au User lsp_setup call lsp#register_server({
-        \ 'name': 'golsp',
-        \ 'cmd': {server_info->['golsp', '-mode', 'stdio']},
+        \ 'name': 'gopls',
+        \ 'cmd': {server_info->['gopls', '-mode', 'stdio']},
         \ 'whitelist': ['go'],
         \ })
 endif
