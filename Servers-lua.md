@@ -1,6 +1,4 @@
-# Install server
-
-For setting up [Alloyed/lua-lsp](https://github.com/Alloyed/lua-lsp).
+# [Alloyed/lua-lsp](https://github.com/Alloyed/lua-lsp).
 
 Get luarocks.
 
@@ -11,7 +9,7 @@ Get luarocks.
     sudo apt-get install luarocks
     # etc
 
-# Install lua components
+## Install lua components
 
     luarocks install --server=http://luarocks.org/dev lua-lsp
     luarocks install luacheck # optional. for linting.
@@ -19,7 +17,7 @@ Get luarocks.
     luarocks install lcf # lua 5.3 only. optional. for code formatting.
 
 
-# vim-lsp setup
+## vim-lsp setup
 
     if executable('lua-lsp')
         au User lsp_setup call lsp#register_server({
