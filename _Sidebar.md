@@ -8,6 +8,7 @@
     - [Flow - Javascript](Servers-Flow)
     - [Go](Servers-Go)
     - [JavaScript](Servers-JavaScript)
+    - [Lua](Servers-Lua)
     - [PHP](Servers-PHP)
     - [Python](Servers-Python)
     - [Ruby](Servers-Ruby)
