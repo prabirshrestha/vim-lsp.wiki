@@ -15,3 +15,4 @@
     - [Swift](Servers-Swift)
     - [TypeScript](Servers-TypeScript)
     - [OCaml+Reason](Servers-OCaml---Reason)
+    - [VHDL](Servers VHDL]
