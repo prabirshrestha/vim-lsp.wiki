@@ -4,8 +4,6 @@ Get luarocks.
 
     brew install luarocks
     # or
-    scoop install luarocks
-    # or
     sudo apt-get install luarocks
     # etc
 
