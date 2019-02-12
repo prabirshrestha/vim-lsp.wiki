@@ -22,7 +22,7 @@ Get luarocks.
     if executable('lua-lsp')
         au User lsp_setup call lsp#register_server({
                     \ 'name': 'lua-lsp',
-                    \ 'cmd': {server_info->['lua-lsp']},
+                    \ 'cmd': {server_info->[&shell, &shellcmdflag, 'lua-lsp']},
                     \ 'whitelist': ['lua'],
                     \ })
     endif
