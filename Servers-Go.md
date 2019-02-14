@@ -12,7 +12,7 @@ go get -u github.com/sourcegraph/go-langserver
 ### Registering in .vimrc
 
 ```vim
-if executable('golsp')
+if executable('gopls')
     au User lsp_setup call lsp#register_server({
         \ 'name': 'gopls',
         \ 'cmd': {server_info->['gopls', '-mode', 'stdio']},
