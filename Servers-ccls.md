@@ -2,7 +2,7 @@
 
 ### Installing server
 
-See [Getting-started](https://github.com/MaskRay/ccls/wiki/Getting-started) for build instructions.
+See [wiki/Home](https://github.com/MaskRay/ccls/wiki/Home) for build instructions.
 
 ### Registering in .vimrc
 
@@ -12,7 +12,7 @@ if executable('ccls')
       \ 'name': 'ccls',
       \ 'cmd': {server_info->['ccls']},
       \ 'root_uri': {server_info->lsp#utils#path_to_uri(lsp#utils#find_nearest_parent_file_directory(lsp#utils#get_buffer_path(), 'compile_commands.json'))},
-      \ 'initialization_options': { 'cacheDirectory': '.ccls-cache' },
+      \ 'initialization_options': {},
       \ 'whitelist': ['c', 'cpp', 'objc', 'objcpp', 'cc'],
       \ })
 endif
