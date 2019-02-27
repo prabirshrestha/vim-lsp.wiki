@@ -22,7 +22,7 @@ au User lsp_setup call lsp#register_server({
      \ })
 ```
 
-## [intelephense-server](https://www.npmjs.com/package/intelephense-server)
+## [intelephense](https://www.npmjs.com/package/intelephense)
 
 A node implementation.
 
