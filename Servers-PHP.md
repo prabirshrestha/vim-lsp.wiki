@@ -1,3 +1,21 @@
+## [intelephense](https://www.npmjs.com/package/intelephense)
+
+A node implementation.
+
+`npm -g install intelephense`
+
+### Registering in .vimrc
+```vim
+au User lsp_setup call lsp#register_server({
+    \ 'name': 'intelephense',
+    \ 'cmd': {server_info->['node', expand('PATH_TO_GLOBAL_NODE_MODULES/intelephense/lib/intelephense.js'), '--stdio']},
+    \ 'initialization_options': {"storagePath": "PATH_TO_TEMP_FOLDER/intelephense"},
+    \ 'whitelist': ['php'],
+    \ })
+```
+
+If you don't have a `~/.npm-global` folder, then probably `/usr/lib/node_modules/`.
+
 ## [php-language-server](https://github.com/felixfbecker/php-language-server)
 A pure PHP implementation of the open [Language Server Protocol](https://github.com/Microsoft/language-server-protocol).
 Provides static code analysis for PHP for any IDE.
@@ -22,20 +40,4 @@ au User lsp_setup call lsp#register_server({
      \ })
 ```
 
-## [intelephense](https://www.npmjs.com/package/intelephense)
 
-A node implementation.
-
-`npm -g install intelephense`
-
-### Registering in .vimrc
-```vim
-au User lsp_setup call lsp#register_server({
-    \ 'name': 'intelephense',
-    \ 'cmd': {server_info->['node', expand('PATH_TO_GLOBAL_NODE_MODULES/intelephense/lib/intelephense.js'), '--stdio']},
-    \ 'initialization_options': {"storagePath": "PATH_TO_TEMP_FOLDER/intelephense"},
-    \ 'whitelist': ['php'],
-    \ })
-```
-
-If you don't have a `~/.npm-global` folder, then probably `/usr/lib/node_modules/`.
