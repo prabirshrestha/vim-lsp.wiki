@@ -7,6 +7,7 @@
     - [Docker](Servers-Docker)
     - [Flow - Javascript](Servers-Flow)
     - [Go](Servers-Go)
+    - [Hack](Servers-Hack)
     - [JavaScript](Servers-JavaScript)
     - [Lua](Servers-Lua)
     - [PHP](Servers-PHP)
