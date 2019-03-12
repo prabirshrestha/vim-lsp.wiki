@@ -1,6 +1,6 @@
 ## [intelephense](https://www.npmjs.com/package/intelephense)
 
-A node implementation.
+A node implementation. **Recommended** (way faster than php-language-server)
 
 `npm -g install intelephense`
 
