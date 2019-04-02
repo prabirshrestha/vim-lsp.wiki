@@ -18,3 +18,4 @@
     - [TypeScript](Servers-TypeScript)
     - [OCaml+Reason](Servers-OCaml---Reason)
     - [VHDL](Servers-VHDL)
+    - [XML](Servers-XML)
