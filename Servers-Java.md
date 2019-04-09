@@ -32,11 +32,11 @@ if executable('java') && filereadable(expand('~/lsp/eclipse.jdt.ls/plugins/org.e
         \     '-Dfile.encoding=UTF-8',
         \     '-Xmx1G',
         \     '-jar',
-        \     exprnd('~/lsp/eclipse.jdt.ls/plugins/org.eclipse.equinox.launcher_1.5.300.v20190213-1655.jar'),
+        \     expand('~/lsp/eclipse.jdt.ls/plugins/org.eclipse.equinox.launcher_1.5.300.v20190213-1655.jar'),
         \     '-configuration',
-        \     exprnd('~/lsp/eclipse.jdt.ls/config_win'),
+        \     expand('~/lsp/eclipse.jdt.ls/config_win'),
         \     '-data',
-        \     exprnd('~/lsp/eclipse.jdt.ls/workspace)'
+        \     expand('~/lsp/eclipse.jdt.ls/workspace)'
         \ ]},
         \ 'whitelist': ['java'],
         \ })
