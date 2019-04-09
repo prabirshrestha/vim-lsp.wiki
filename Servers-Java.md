@@ -36,7 +36,7 @@ if executable('java') && filereadable(expand('~/lsp/eclipse.jdt.ls/plugins/org.e
         \     '-configuration',
         \     expand('~/lsp/eclipse.jdt.ls/config_win'),
         \     '-data',
-        \     expand('~/lsp/eclipse.jdt.ls/workspace)'
+        \     expand('~/lsp/eclipse.jdt.ls/workspace')
         \ ]},
         \ 'whitelist': ['java'],
         \ })
