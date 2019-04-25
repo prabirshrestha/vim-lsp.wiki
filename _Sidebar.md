@@ -15,6 +15,7 @@
     - [Python](Servers-Python)
     - [Ruby](Servers-Ruby)
     - [Rust](Servers-Rust)
+    - [Scala](Servers-Scala)
     - [Swift](Servers-Swift)
     - [TypeScript](Servers-TypeScript)
     - [OCaml+Reason](Servers-OCaml---Reason)
