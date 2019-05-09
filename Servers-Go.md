@@ -20,7 +20,6 @@ if executable('gopls')
         \ 'whitelist': ['go'],
         \ })
     autocmd BufWritePre *.go LspDocumentFormatSync
-
 endif
 ```
 
