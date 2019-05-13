@@ -26,3 +26,18 @@ Get luarocks.
                     \ 'whitelist': ['lua'],
                     \ })
     endif
+
+## Project setup
+
+For completion support, you need a `.luacompleterc` in the root of the project. It should contain something like this:
+
+    {
+      "global": {
+      },
+      "luaVersion": "luajit-2.0",
+      "packagePath": "src/?.lua;src/?/init.lua;src/lib/?.lua;src/lib/?/init.lua",
+      "cwd": "~/code/game/projectname"
+    }
+    # vim:set ft=json:
+
+Ensure luaVersion is correct (may be "5.2", "5.1", etc). This is the most important value in this file. See also [luacompleterc documentation](https://github.com/dapetcu21/atom-autocomplete-lua#configuration).
