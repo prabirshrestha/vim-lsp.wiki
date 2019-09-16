@@ -2,7 +2,7 @@
 
 ## [typescript-language-server](https://github.com/theia-ide/typescript-language-server)
 
-The typescript-language-server is capable of giving intelligent LSP functionality for both TypeScript and JavaScript. This will show you how to set things up for TypeScript. See (JavaScript)[Servers JavaScript] for details on how to set up the `typescript-language-server` for JavaScript.
+The typescript-language-server is capable of giving intelligent LSP functionality for both TypeScript and JavaScript. This will show you how to set things up for TypeScript. See [[JavaScript|Servers JavaScript]] for details on how to set up the `typescript-language-server` for JavaScript.
 
 ### Installing server
 
