@@ -1,4 +1,4 @@
-# [KotlinLanguageServer](https://github.com/fwcd/KotlinLanguageServer)
+# [KotlinLanguageServer](https://github.com/fwcd/kotlin-language-server)
 
 ## Requirements
 
@@ -11,20 +11,20 @@
 ```sh
 mkdir -p ~/lsp/KotlinLanguageServer
 cd ~/lsp/KotlinLanguageServer
-curl -L https://github.com/fwcd/KotlinLanguageServer/releases/download/0.1.13/server-0.1.13.zip -O
-unzip server-0.1.13.zip
+curl -L https://github.com/fwcd/kotlin-language-server/releases/download/0.3.0/server.zip -O
+unzip server.zip
 ```
 
 ### Registering in .vimrc
 
 ```vim
-if executable(expand('~/lsp/KotlinLanguageServer/server-0.1.13/bin/server'))
+if executable(expand('~/lsp/KotlinLanguageServer/server/bin/kotlin-language-server'))
     au User lsp_setup call lsp#register_server({
         \ 'name': 'KotlinLanguageServer',
         \ 'cmd': {server_info->[
         \     &shell,
         \     &shellcmdflag,
-        \     expand('~/lsp/KotlinLanguageServer/server-0.1.13/bin/server')
+        \     expand('~/lsp/KotlinLanguageServer/server/bin/kotlin-language-server')
         \ ]},
         \ 'whitelist': ['kotlin']
         \ })
