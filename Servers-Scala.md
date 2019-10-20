@@ -1,4 +1,4 @@
-## [metals-vim](https://github.com/sourcegraph/go-langserver)
+## [metals-vim](https://github.com/scalameta/metals)
 
 ### Installing server
 
