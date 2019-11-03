@@ -8,6 +8,7 @@
     - [Flow - Javascript](Servers-Flow)
     - [Go](Servers-Go)
     - [Hack](Servers-Hack)
+    - [HTML](Servers-HTML)
     - [Java](Servers-Java)
     - [JavaScript](Servers-JavaScript)
     - [Kotlin](Servers-Kotlin)
