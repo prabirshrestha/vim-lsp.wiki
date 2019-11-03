@@ -2,6 +2,7 @@
 
 ### Installation
 Presently there is only the extracted vscode-html language server.
+
 `npm install --global vscode-html-languageserver-bin`
 
 ### Registration
