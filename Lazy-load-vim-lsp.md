@@ -75,7 +75,7 @@ command! IDE
 	\ | call lsp#enable()
 ```
 
-And that is it!
+And that is it! When using Vim just type `:IDE` to load `vim-lsp`.
 
 Of course, you may wish to add to the list of packages that are loaded in
 your version of “IDE” mode. Pay special attention to the `source $MYVIMRC`
@@ -89,11 +89,12 @@ As an example, this is how you might like to handle [folds]:
   [groups]: https://vim-jp.org/vimdoc-en/autocmd.html#autocmd-groups
 
 ```vim
-" Never have open folds when opening a file
+" Regardless of whether they are enabled, always expand folds when loading
+" a file. If we run :IDE after enabling, our fold's expanded state is then
+" maintained.
 set foldlevelstart=99
 if get(g:, '__ide_mode_enabled', 0)
 	set foldenable foldcolumn=4
-	set signcolumn=yes
 else
 	set nofoldenable
 endif
