@@ -30,7 +30,7 @@ cd .vim/pack/manual/opt
 tar xzvf /tmp/async.vim-master.tar.gz
 tar xzvf /tmp/vim-lsp-master.tar.gz
 mv async.vim-master async.vim
-mv async-lsp-master async-lsp
+mv vim-lsp-master vim-lsp
 ```
 
 (Well, that was quite laboursome! You can see why package _managers_ still
