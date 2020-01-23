@@ -11,6 +11,7 @@
     - [HTML](Servers-HTML)
     - [Java](Servers-Java)
     - [JavaScript](Servers-JavaScript)
+    - [Julia](Servers-Julia)
     - [Kotlin](Servers-Kotlin)
     - [Lua](Servers-Lua)
     - [PHP](Servers-PHP)
