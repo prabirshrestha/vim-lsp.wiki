@@ -24,5 +24,6 @@
     - [TypeScript](Servers-TypeScript)
     - [OCaml+Reason](Servers-OCaml---Reason)
     - [VHDL](Servers-VHDL)
+    - [Vim](Servers-Vim)
     - [XML](Servers-XML)
     - [YAML](Servers-YAML)
