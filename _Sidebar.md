@@ -25,3 +25,4 @@
     - [OCaml+Reason](Servers-OCaml---Reason)
     - [VHDL](Servers-VHDL)
     - [XML](Servers-XML)
+    - [YAML](Servers-YAML)
