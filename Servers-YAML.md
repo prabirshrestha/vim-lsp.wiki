@@ -1,6 +1,6 @@
-## [yaml-language-server](https://www.npmjs.com/package/yaml-language-server)
+## [yaml-language-server](https://github.com/redhat-developer/yaml-language-server)
 
-### Installing server
+### [Installing server](https://www.npmjs.com/package/yaml-language-server)
 
 ```
 npm install -g yaml-language-server
