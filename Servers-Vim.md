@@ -17,9 +17,8 @@ if executable('vim-language-server')
         \ 'cmd': {server_info->['vim-language-server', '--stdio']},
         \ 'whitelist': ['vim'],
         \ 'initialization_options': {
-        \   'iskeyword': '@,48-57,_,192-255,-#',
-        \   'vimruntime': expand($VIMRUNTIME),
-        \   'suggest': { 'fromVimruntime': v:true },
+        \   'vimruntime': $VIMRUNTIME,
+        \   'runtimepath': &rtp,
         \ }})
   augroup END
 endif
