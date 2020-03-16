@@ -1,23 +1,49 @@
-## [intelephense](https://www.npmjs.com/package/intelephense)
+## [intelephense](https://github.com/bmewburn/intelephense-docs)
 
 A node implementation. **Recommended** (way faster than php-language-server)
 
-`npm -g install intelephense`
+### [Installing server](https://www.npmjs.com/package/intelephense)
 
-### Registering in .vimrc
-```vim
-au User lsp_setup call lsp#register_server({
-    \ 'name': 'intelephense',
-    \ 'cmd': {server_info->['node', expand('PATH_TO_GLOBAL_NODE_MODULES/intelephense/lib/intelephense.js'), '--stdio']},
-    \ 'initialization_options': {"storagePath": "PATH_TO_TEMP_FOLDER/intelephense"},
-    \ 'whitelist': ['php'],
-    \ 'workspace_config': { 'intelephense': {
-    \   'files.associations': ['*.php'],
-    \ }},
-    \ })
+```
+npm -g install intelephense
 ```
 
-If you don't have a `~/.npm-global` folder, then probably `/usr/lib/node_modules/`.
+### Registering in .vimrc
+
+- Please set `storagePath` to any directory, e.g. `'storagePath': '/tmp/intelephense'`
+- Refer to "Configuration Options" in [intellephens-docs](https://github.com/bmewburn/intelephense-docs) for configuration of `workspace_config`.
+
+```vim
+if executable('intelephense')
+  augroup LspPHPIntelephense
+    au!
+    au User lsp_setup call lsp#register_server({
+        \ 'name': 'intelephense',
+        \ 'cmd': {server_info->[&shell, &shellcmdflag, 'intelephense --stdio']},
+        \ 'whitelist': ['php'],
+        \ 'initialization_options': {'storagePath': '/tmp/intelephense'},
+        \ 'workspace_config': {
+        \   'intelephense': {
+        \     'files': {
+        \       'maxSize': 1000000,
+        \       'associations': ['*.php', '*.phtml'],
+        \       'exclude': [],
+        \     },
+        \     'completion': {
+        \       'insertUseDeclaration': v:true,
+        \       'fullyQualifyGlobalConstantsAndFunctions': v:false
+        \       'triggerParameterHints': v:true,
+        \       'maxItems': 100,
+        \     },
+        \     'format': {
+        \       'enable': v:true
+        \     },
+        \   },
+        \ }
+        \})
+  augroup END
+endif
+```
 
 ## [php-language-server](https://github.com/felixfbecker/php-language-server)
 A pure PHP implementation of the open [Language Server Protocol](https://github.com/Microsoft/language-server-protocol).
@@ -42,5 +68,3 @@ au User lsp_setup call lsp#register_server({
      \ 'whitelist': ['php'],                                                     
      \ })
 ```
-
-
