@@ -31,7 +31,7 @@ if executable('intelephense')
         \     },
         \     'completion': {
         \       'insertUseDeclaration': v:true,
-        \       'fullyQualifyGlobalConstantsAndFunctions': v:false
+        \       'fullyQualifyGlobalConstantsAndFunctions': v:false,
         \       'triggerParameterHints': v:true,
         \       'maxItems': 100,
         \     },
