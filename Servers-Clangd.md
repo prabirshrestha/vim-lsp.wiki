@@ -76,3 +76,10 @@ if executable('clangd')
         \ })
 endif
 ```
+
+Alternatively if you are a `Plug` user you may also register the clangd lsp using:
+```
+Plug 'prabirshrestha/vim-lsp'
+...
+Plug 'piec/vim-lsp-clangd'
+```
