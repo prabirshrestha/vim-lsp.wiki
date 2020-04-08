@@ -24,13 +24,13 @@ cd ~/lsp/groovy-language-server
 ### Registering in .vimrc
 
 ```vim
-if executable('java') && filereadable(expand('$HOME/lsp/groovy-language-server/build/libs/groovy-language-server.jar'))
+if executable('java') && filereadable(expand('$HOME/lsp/groovy-language-server/build/libs/groovy-language-server-all.jar'))
   autocmd User lsp_setup call lsp#register_server({
     \'name': 'groovy-language-server',
     \'cmd': {server_info->[
     \  'java',
     \  '-jar',
-    \  expand('$HOME/lsp/groovy-language-server/build/libs/groovy-language-server.jar')
+    \  expand('$HOME/lsp/groovy-language-server/build/libs/groovy-language-server-all.jar')
     \]},
     \'whitelist': ['groovy']
     \})
