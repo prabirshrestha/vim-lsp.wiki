@@ -56,7 +56,7 @@ and an [event loop](http://sabre.io/event/loop/) for concurrency.
 ### Installing server with Plug in .vimrc
 
 ```vim
-Plug 'felixfbecker/php-language-server', {'do': 'composer install && composer run-script parse-stubs'}
+Plug 'felixfbecker/php-language-server', {'do': 'composer install && composer run-script parse-stubs', for: []}
 ```
 
 ### Registering in .vimrc
