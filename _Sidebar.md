@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Servers]]
+    - [Bash](Servers-Bash)
     - [ccls - C/C++](Servers-ccls)
     - [Clangd - C/C++](Servers-Clangd)
     - [Css/Less/Sass](Servers-Css)
