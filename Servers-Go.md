@@ -10,7 +10,7 @@ go get -u github.com/sourcegraph/go-langserver
 ```
 
 ### Registering in .vimrc
-
+#### gopls
 ```vim
 if executable('gopls')
     au User lsp_setup call lsp#register_server({
@@ -21,7 +21,15 @@ if executable('gopls')
     autocmd BufWritePre *.go LspDocumentFormatSync
 endif
 ```
+Alternatively if you are a Plug user you may also register the gopls lsp using:
+```
+Plug 'prabirshrestha/vim-lsp'
+...
+Plug 'piec/vim-lsp-gopls'
+```
 
+----
+#### go-langserver
 ```vim
 if executable('go-langserver')
     au User lsp_setup call lsp#register_server({
