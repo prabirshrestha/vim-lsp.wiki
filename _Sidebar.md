@@ -8,6 +8,7 @@
     - [Docker](Servers-Docker)
     - [Flow - Javascript](Servers-Flow)
     - [Go](Servers-Go)
+    - [Godot](Servers-Godot)
     - [Groovy](Servers-Groovy)
     - [Hack](Servers-Hack)
     - [HTML](Servers-HTML)
