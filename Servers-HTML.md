@@ -7,11 +7,11 @@ Presently there is only the extracted vscode-html language server.
 
 ### Registration
 ```viml
-if executable('html-languageserver')                         
-  au User lsp_setup call lsp#register_server({               
-    \ 'name': 'html-languageserver',                     
-    \ 'cmd': {server_info->[&shell, &shellcmdflag, 'html-languageserver --stdio']},                                   
-    \ 'whitelist': ['html'],                             
-  \ })                                                       
-endif                                                        
+if executable('html-languageserver')
+  au User lsp_setup call lsp#register_server({
+    \ 'name': 'html-languageserver',
+    \ 'cmd': {server_info->[&shell, &shellcmdflag, 'html-languageserver --stdio']},
+    \ 'whitelist': ['html'],
+  \ })
+endif
 ```
