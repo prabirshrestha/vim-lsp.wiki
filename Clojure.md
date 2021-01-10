@@ -32,3 +32,5 @@ au User lsp_setup call lsp#register_server({
     \ })
 endif
 ```
+
+> *Note:* the supported lsp feature set is wildly different between these servers.
