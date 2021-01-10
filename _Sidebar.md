@@ -3,6 +3,7 @@
     - [Bash](Servers-Bash)
     - [ccls - C/C++](Servers-ccls)
     - [Clangd - C/C++](Servers-Clangd)
+    - [Clojure](Servers-Clojure)
     - [Css/Less/Sass](Servers-Css)
     - [cquery - C/C++](Servers-cquery)
     - [Docker](Servers-Docker)
