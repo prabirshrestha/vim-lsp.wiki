@@ -10,24 +10,11 @@ In order to install the sourcekit-lsp language server, please follow the instruc
 
 ### Setup `vim-lsp`
 
-1. Install [vim-lsp-swift](https://github.com/ryanolsonx/vim-lsp-swift) (which automatically registers the language server for Swift)
-OR
-2. Register the `sourcekit-lsp` yourself in your .vimrc
+Register the `sourcekit-lsp` yourself in your .vimrc
 
 ### Installing [vim-lsp-swift](https://github.com/ryanolsonx/vim-lsp-swift)
 
-If you'd like the `vim-lsp-swift` plugin to register the `sourcekit-lsp` for you, install the `vim-lsp-swift` plugin:
-
-```vim
-" After vim-lsp, etc
-Plug 'ryanolsonx/vim-lsp-swift'
-```
-
-For more information, check out [ryanolsonx/vim-lsp-swift](https://github.com/ryanolsonx/vim-lsp-swift).
-
-### Registering in .vimrc
-
-Here's an example that shows how to manually setup a language server for Swift.
+Here's an example that shows how to manually set up a language server for Swift.
 
 ```vim
 if executable('sourcekit-lsp')
