@@ -12,6 +12,7 @@
     - [Godot](Servers-Godot)
     - [Groovy](Servers-Groovy)
     - [Hack](Servers-Hack)
+    - [Haskell](Servers-Haskell)
     - [HTML](Servers-HTML)
     - [Java](Servers-Java)
     - [JavaScript](Servers-JavaScript)
