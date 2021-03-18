@@ -4,7 +4,7 @@
 
 ### Installing Language Server
 
-- Follow instructions [here](https://github.com/clojure-lsp/clojure-lsp#installation)
+- Follow instructions [here](https://clojure-lsp.github.io/clojure-lsp/installation/)
 
 ### Registration
 ```vim
