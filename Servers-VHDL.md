@@ -43,9 +43,9 @@ If you choose to compile GHDL yourself, don't forget to add `ghdl-ls` binary to 
 ### Registering in .vimrc
 Configuration is almost identical as for `rust_hdl`.
 ```vim
-if executable('vhdl_ls')
+if executable('ghdl-ls')
     au User lsp_setup call lsp#register_server({
-        \ 'name': 'vhdl_ls',
+        \ 'name': 'ghdl-ls',
         \ 'cmd': {server_info->['ghdl-ls']}, " add [-v] for debugging purposes and enable `vim-lsp` logging
         \ 'root_uri':{server_info->lsp#utils#path_to_uri(lsp#utils#find_nearest_parent_file_directory(lsp#utils#get_buffer_path(), 'hdl-prj.json'))},
         \ 'whitelist': ['vhdl', 'vhd'],
