@@ -5,7 +5,7 @@
 Pick any one of the following servers.
 
 ```sh
-go get -u golang.org/x/tools/gopls
+go install golang.org/x/tools/gopls@latest
 go get -u github.com/sourcegraph/go-langserver
 ```
 
