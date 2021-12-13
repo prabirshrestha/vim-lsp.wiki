@@ -26,6 +26,7 @@
     - [Rust](Servers-Rust)
     - [Scala](Servers-Scala)
     - [Swift](Servers-Swift)
+    - [Tex](Servers-Tex)
     - [TypeScript](Servers-TypeScript)
     - [OCaml+Reason](Servers-OCaml---Reason)
     - [VHDL](Servers-VHDL)
