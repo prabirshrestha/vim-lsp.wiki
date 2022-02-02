@@ -6,7 +6,7 @@ Pick any one of the following servers.
 
 ```sh
 go install golang.org/x/tools/gopls@latest
-go get -u github.com/sourcegraph/go-langserver
+go install github.com/sourcegraph/go-langserver@latest
 ```
 
 ### Registering in .vimrc
