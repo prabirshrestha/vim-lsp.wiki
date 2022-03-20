@@ -15,8 +15,8 @@ go install github.com/sourcegraph/go-langserver@latest
 if executable('gopls')
     au User lsp_setup call lsp#register_server({
         \ 'name': 'gopls',
-        \ 'cmd': {server_info->['gopls']},
-        \ 'whitelist': ['go'],
+        \ 'cmd': {server_info->['gopls', '-remote=auto']},
+        \ 'allowlist': ['go'],
         \ })
     autocmd BufWritePre *.go LspDocumentFormatSync
 endif
