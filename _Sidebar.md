@@ -8,6 +8,7 @@
     - [cquery - C/C++](Servers-cquery)
     - [CWL](Servers-CWL)
     - [Docker](Servers-Docker)
+    - [Erlang](Servers-Erlang)
     - [Flow - Javascript](Servers-Flow)
     - [Go](Servers-Go)
     - [Godot](Servers-Godot)
