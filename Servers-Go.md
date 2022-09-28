@@ -1,16 +1,15 @@
-## [go-langserver](https://github.com/sourcegraph/go-langserver)
-
 ### Installing server
 
-Pick any one of the following servers.
+Since January 2021 `gopls` is the official language server for Go.
+
+To install it:
 
 ```sh
 go install golang.org/x/tools/gopls@latest
-go install github.com/sourcegraph/go-langserver@latest
 ```
 
-### Registering in .vimrc
-#### gopls
+### Registering the language server in .vimrc
+
 ```vim
 if executable('gopls')
     au User lsp_setup call lsp#register_server({
@@ -21,22 +20,21 @@ if executable('gopls')
     autocmd BufWritePre *.go LspDocumentFormatSync
 endif
 ```
-Alternatively if you are a Plug user you may also register the gopls lsp using:
+
+The purpose of the `-remote=auto` option is to prevent launching the same server multiple times if it was already started by some other plugin, which will often be the case, since `vim-go` is widely used.
+
+If you are also using `vim-go`, you need to disable the completion provided by it, which is enabled by default. Add this to your `~/.vimrc`:
+
+```vim
+let g:go_code_completion_enabled = 1
 ```
+
+### Alternative registration method
+
+If you are a Plug user you may also register the `gopls` LSP server using:
+
+```vim
 Plug 'prabirshrestha/vim-lsp'
 ...
 Plug 'piec/vim-lsp-gopls'
-```
-
-----
-#### go-langserver
-```vim
-if executable('go-langserver')
-    au User lsp_setup call lsp#register_server({
-        \ 'name': 'go-langserver',
-        \ 'cmd': {server_info->['go-langserver', '-gocodecompletion']},
-        \ 'whitelist': ['go'],
-        \ })
-    autocmd BufWritePre *.go LspDocumentFormatSync
-endif
 ```
