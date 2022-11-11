@@ -2,7 +2,7 @@
 
 `rust-analyzer` replaces RLS, which is now deprecated.
 
-### Installing servier
+### Installing server
 
 ```
 rustup update
