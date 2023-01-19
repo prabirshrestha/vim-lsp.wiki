@@ -17,7 +17,9 @@ if executable('gopls')
         \ 'cmd': {server_info->['gopls', '-remote=auto']},
         \ 'allowlist': ['go'],
         \ })
-    autocmd BufWritePre *.go LspDocumentFormatSync
+    autocmd BufWritePre *.go
+        \ call execute('LspDocumentFormatSync') |
+        \ call execute('LspCodeActionSync source.organizeImports')
 endif
 ```
 
