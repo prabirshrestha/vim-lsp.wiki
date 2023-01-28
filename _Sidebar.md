@@ -28,6 +28,7 @@
     - [Scala](Servers-Scala)
     - [Swift](Servers-Swift)
     - [Tex](Servers-Tex)
+    - [TOML](Servers-TOML)
     - [TypeScript](Servers-TypeScript)
     - [OCaml+Reason](Servers-OCaml---Reason)
     - [VHDL](Servers-VHDL)
