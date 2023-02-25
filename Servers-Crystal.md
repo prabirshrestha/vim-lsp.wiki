@@ -1,20 +1,16 @@
-## [Scry](https://github.com/crystal-lang-tools/scry)
+# [Crystalline](https://github.com/elbywan/crystalline)
 
-### Installing Server
 
-Follow these steps to install Scry: https://github.com/crystal-lang-tools/scry#installation
+## Install crystalline
 
-If you are archlinux user, you can also get from [AUR](https://aur.archlinux.org/packages/scry-git/).
-
-### Registering in .vimrc
+## In .vimrc
 
 ```vim
-if executable('scry')
+if executable('crystalline')
     au User lsp_setup call lsp#register_server({
-        \ 'name': 'scry',
-        \ 'cmd': {server_info->['scry', '--stdio']},
-        \ 'whitelist': ['crystal', 'ecrystal'],
+        \ 'name': 'crystalline',
+        \ 'cmd': {server_info->['crystalline', '--stdio']},
+        \ 'whitelist': ['crystal'],
         \ })
 endif
-
 ```
