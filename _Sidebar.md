@@ -4,7 +4,7 @@
     - [ccls - C/C++](Servers-ccls)
     - [Clangd - C/C++](Servers-Clangd)
     - [Clojure](Servers-Clojure)
-    - [Crystal](Server-Crystal)
+    - [Crystal](Servers-Crystal)
     - [Css/Less/Sass](Servers-Css)
     - [cquery - C/C++](Servers-cquery)
     - [CWL](Servers-CWL)
