@@ -25,12 +25,11 @@ au User lsp_setup call lsp#register_server({
 ### Registration
 
 ```vim
-  au User lsp_setup call lsp#register_server({
-    \ 'name': 'clj-kondo',
-    \ 'cmd': {server_info->[&shell, &shellcmdflag, 'java -jar ~/clj-kondo-lsp']},
-    \ 'allowlist': ['clojure', 'clojurescript']
-    \ })
-endif
+au User lsp_setup call lsp#register_server({
+  \ 'name': 'clj-kondo',
+  \ 'cmd': {server_info->[&shell, &shellcmdflag, 'java -jar ~/clj-kondo-lsp']},
+  \ 'allowlist': ['clojure', 'clojurescript']
+  \ })
 ```
 
 > *Note:* the supported lsp feature set is wildly different between these servers.
