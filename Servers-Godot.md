@@ -1,4 +1,6 @@
-Godot uses a TCP language server that's built into the editor. vim-lsp requires netcat (nc on unix-like) to communicate with TCP servers.
+_For most up to date configuration, see [godot.vim in vim-lsp-settings](https://github.com/mattn/vim-lsp-settings/blob/master/settings/godot.vim)_
+
+Godot uses a TCP language server that's built into the editor. ~vim-lsp requires netcat (nc on unix-like) to communicate with TCP servers.~ vim-lsp now [supports tcp](https://github.com/prabirshrestha/vim-lsp/pull/985), so this config is out of date.
 
 ```
 au User lsp_setup 
