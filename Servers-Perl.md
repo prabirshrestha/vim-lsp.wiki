@@ -13,7 +13,7 @@ Then you can install `PIL`:
 cpan PIL
 ```
 
-Once the `pil` is installed in your `PATH`, you can register it in your .vimrc
+Once the `pls` is installed in your `PATH`, you can register it in your .vimrc
 
 ### Registering in .vimrc
 
