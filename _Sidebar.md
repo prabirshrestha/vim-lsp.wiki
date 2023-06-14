@@ -22,6 +22,7 @@
     - [Julia](Servers-Julia)
     - [Kotlin](Servers-Kotlin)
     - [Lua](Servers-Lua)
+    - [Perl](Servers-Perl)
     - [PHP](Servers-PHP)
     - [Python](Servers-Python)
     - [Ruby](Servers-Ruby)
