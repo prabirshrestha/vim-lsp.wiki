@@ -1,50 +1,52 @@
 # [eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls)
 
 ## Requirements
+- Java 17 or later
 
-- Java 1.8 or later
+## Installing server
+### Automatically
+I searched the Debian, Fedora, Gentoo, and Ubuntu package websites and came up empty.  If you are using Arch (btw), you can install the package via the `jdtls` AUR package.
 
-
-## Install
-
-### Download jar file
-
+#### Arch Linux (via AUR)
+As root/`sudo`, install a recent JDK from `pacman`:
 ```sh
-mkdir -p ~/lsp/eclipse.jdt.ls
-cd ~/lsp/eclipse.jdt.ls
-curl -L http://download.eclipse.org/jdtls/milestones/0.47.0/jdt-language-server-0.47.0-201911150945.tar.gz -O
-tar xf jdt-language-server-0.47.0-201911150945.tar.gz
+pacman -S java-runtime-common jdk-openjdk
 ```
 
-### Registering in .vimrc
+Make sure you have a recent Java environment selected (v17 or greater) by running `archinux-java status`, and set one with `archlinux-java set VERSION` (where `VERSION` is the name of the Java environment you want from the list).
+
+Then, install the AUR `jdtls` package with your [AUR helper](https://wiki.archlinux.org/title/AUR_helpers) of choice.
+
+### Manually
+If you are on an operating system or Linux distribution that does not have a `jdtls` package (most don't), you will need to download the latest tarball from [the Eclipse Foundation website](https://download.eclipse.org/jdtls/milestones/):
+```sh
+mkdir -p /tmp/jdtls.dl
+cd /tmp/jdtls.dl
+curl -L https://download.eclipse.org/jdtls/milestones/1.40.0/jdt-language-server-1.40.0-202409261450.tar.gz -O
+```
+
+Extract the tarball in the desired `PREFIX`:
+```sh
+PREFIX="$HOME/.local"
+mkdir -p "$PREFIX/share/java/jdtls"
+cd "$PREFIX/share/java/jdtls"
+tar -xzf /tmp/jdtls.dl/jdt-language-server-1.40.0-202409261450.tar.gz
+```
+
+Then, install the `jdtls` helper script somewhere in your `PATH`:
+```
+[ ! -d "$HOME/bin" ] && mkdir -p "$HOME/bin" && echo 'export PATH="$HOME/bin:$PATH"' >> "$HOME/.profile"
+ln -s "$PREFIX/share/java/jdtls/bin/jdtls" "$HOME/bin/jdtls"
+```
+
+## Registering in .vimrc
 
 ```vim
-if executable('java') && filereadable(expand('~/lsp/eclipse.jdt.ls/plugins/org.eclipse.equinox.launcher_1.5.600.v20191014-2022.jar'))
+if executable('jdtls')
     au User lsp_setup call lsp#register_server({
-        \ 'name': 'eclipse.jdt.ls',
-        \ 'cmd': {server_info->[
-        \     'java',
-        \     '-Declipse.application=org.eclipse.jdt.ls.core.id1',
-        \     '-Dosgi.bundles.defaultStartLevel=4',
-        \     '-Declipse.product=org.eclipse.jdt.ls.core.product',
-        \     '-Dlog.level=ALL',
-        \     '-noverify',
-        \     '-Dfile.encoding=UTF-8',
-        \     '-Xmx1G',
-        \     '-jar',
-        \     expand('~/lsp/eclipse.jdt.ls/plugins/org.eclipse.equinox.launcher_1.5.600.v20191014-2022.jar'),
-        \     '-configuration',
-        \     expand('~/lsp/eclipse.jdt.ls/config_win'),
-        \     '-data',
-        \     getcwd()
-        \ ]},
-        \ 'whitelist': ['java'],
+        \ 'name': 'Eclipse JDT Language Server',
+        \ 'cmd': {server_info->['jdtls', '-data', getcwd()]},
+        \ 'allowlist': ['java']
         \ })
 endif
 ```
-
-Change `config_win` according to the environment.
-
-- Windows: `config_win`
-- Linux: `config_linux`
-- Mac: `config_mac`
