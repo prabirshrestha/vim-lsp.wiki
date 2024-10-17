@@ -39,6 +39,8 @@ Then, install the `jdtls` helper script somewhere in your `PATH`:
 ln -s "$PREFIX/share/java/jdtls/bin/jdtls" "$HOME/bin/jdtls"
 ```
 
+If you made changes to your `PATH`, you may need to restart your shell.
+
 ## Registering in .vimrc
 
 ```vim
