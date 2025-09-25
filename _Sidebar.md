@@ -19,6 +19,7 @@
     - [HTML](Servers-HTML)
     - [Java](Servers-Java)
     - [JavaScript](Servers-JavaScript)
+    - [JSON](Servers-JSON)
     - [Julia](Servers-Julia)
     - [Kotlin](Servers-Kotlin)
     - [Lua](Servers-Lua)
