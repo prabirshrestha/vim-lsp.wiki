@@ -36,7 +36,6 @@ if executable('vscode-html-language-server')
         \ 'initialization_options': {
         \   'provideFormatter': v:true,
         \   'embeddedLanguages': {'css': v:true, 'javascript': v:true}
-        \ },
-        \ })
+        \ }})
 endif
 ```
