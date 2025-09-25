@@ -34,7 +34,6 @@ npm install -g vscode-langservers-extracted
 
 ```vim
 if executable('vscode-css-language-server')
-  " npm i -g vscode-langservers-extracted
   autocmd User lsp_setup call lsp#register_server({
         \ 'name': 'vscode-css-language-server',
         \ 'cmd': {server_info->[&shell, &shellcmdflag, 'vscode-css-language-server --stdio']},
