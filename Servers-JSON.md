@@ -16,7 +16,6 @@ if executable('vscode-json-language-server')
         \ 'whitelist': ['json', 'jsonc'],
         \ 'initialization_options': {
         \   'provideFormatter': v:true
-        \ },
-        \ })
+        \ }})
 endif
 ```
