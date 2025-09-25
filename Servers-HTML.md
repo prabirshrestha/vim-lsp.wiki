@@ -15,9 +15,9 @@ if executable('html-languageserver')
 endif
 ```
 
-Alternatively, you can install vscode-langservers-extracted.
-
 ## [vscode-langservers-extracted](https://github.com/hrsh7th/vscode-langservers-extracted)
+
+Alternatively, you can install vscode-langservers-extracted.
 
 ### [Installing server](https://www.npmjs.com/package/vscode-langservers-extracted)
 
