@@ -40,7 +40,6 @@ if executable('vscode-css-language-server')
         \ 'whitelist': ['css', 'less', 'sass'],
         \ 'initialization_options': {
         \   'provideFormatter': v:true
-        \ },
-        \ })
+        \ }})
 endif
 ```
