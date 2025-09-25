@@ -10,15 +10,13 @@ npm install -g vscode-langservers-extracted
 
 ```vim
 if executable('vscode-json-language-server')
-  augroup LspJSON
-    autocmd!
-    autocmd User lsp_setup call lsp#register_server({
-          \ 'name': 'vscode-json-language-server',
-          \ 'cmd': {server_info->[&shell, &shellcmdflag, 'vscode-json-language-server --stdio']},
-          \ 'whitelist': ['json', 'jsonc'],
-          \ 'initialization_options': {
-          \   'provideFormatter': v:true
-          \ }})
-  augroup END
+  autocmd User lsp_setup call lsp#register_server({
+        \ 'name': 'vscode-json-language-server',
+        \ 'cmd': {server_info->[&shell, &shellcmdflag, 'vscode-json-language-server --stdio']},
+        \ 'whitelist': ['json', 'jsonc'],
+        \ 'initialization_options': {
+        \   'provideFormatter': v:true
+        \ },
+        \ })
 endif
 ```
