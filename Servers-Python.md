@@ -47,6 +47,8 @@ uv tool install ty
 uv tool install ruff
 ```
 
+If you do not use `uv`, use the tool you prefer for installing executable Python packages.
+
 ### Registering in .vimrc
 
 ```vim
