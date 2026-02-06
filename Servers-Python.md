@@ -36,3 +36,33 @@ endif
 ```
 
 The full set of options that can be manipulated can be found in [package.json](https://github.com/palantir/python-language-server/blob/develop/vscode-client/package.json).
+
+## [ty](https://docs.astral.sh/ty/) and [ruff](https://docs.astral.sh/ruff/)
+
+`ty` is a type checker and language server for Python. `ruff` is a linter and code formatter for Python.
+
+### Installing server
+```sh
+uv tool install ty
+uv tool install ruff
+```
+
+### Registering in .vimrc
+
+```vim
+if executable('ty')
+    au User lsp_setup call lsp#register_server({
+        \ 'name': 'ty',
+        \ 'cmd': {server_info->['ty', 'server']},
+        \ 'allowlist': ['python'],
+        \ })
+endif
+
+if executable('ruff')
+    au User lsp_setup call lsp#register_server({
+        \ 'name': 'ruff',
+        \ 'cmd': {server_info->['ruff', 'server']},
+        \ 'allowlist': ['python'],
+        \ })
+endif
+```
