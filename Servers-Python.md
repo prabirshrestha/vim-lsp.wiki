@@ -37,6 +37,34 @@ endif
 
 The full set of options that can be manipulated can be found in [package.json](https://github.com/palantir/python-language-server/blob/develop/vscode-client/package.json).
 
+## [basedpyright](https://docs.basedpyright.com)
+
+Static type checker and language server for Python.
+
+### Installing server
+
+```sh
+pip install basedpyright
+```
+
+Once `basedpyright` is installed, you can register the `basedpyright-langserver` executable in your .vimrc
+
+### Registering in .vimrc
+
+```vim
+if executable('basedpyright-langserver')
+    au User lsp_setup call lsp#register_server({
+        \ 'name': 'basedpyright',
+        \ 'cmd': {server_info->['basedpyright-langserver', '--stdio']},
+        \ 'allowlist': ['python'],
+        \ })
+endif
+```
+
+### Workspace Configuration
+
+basedpyright can be configured either through creating a `pyrightconfig.json` in your project directory or by adding a `[tool.basedpyright]` section to your `pyproject.toml`. For detailed instructions consult the [basedpyright documentation](https://docs.basedpyright.com/latest/configuration/config-files/).
+
 ## [ty](https://docs.astral.sh/ty/) and [ruff](https://docs.astral.sh/ruff/)
 
 `ty` is a type checker and language server for Python. `ruff` is a linter and code formatter for Python.
